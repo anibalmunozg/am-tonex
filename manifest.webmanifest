@@ -2,7 +2,7 @@
   "id": "./",
   "name": "AM-Tonex",
   "short_name": "AM-Tonex",
-  "description": "Editor y control por pedal para TONEX ONE (USB + Bluetooth)",
+  "description": "Editor and footswitch control for TONEX ONE (USB + Bluetooth)",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#08080a",
@@ -34,6 +34,5 @@
     }
   ],
   "scope": "./",
-  "lang": "es",
-  "orientation": "portrait"
+  "lang": "en"
 }
